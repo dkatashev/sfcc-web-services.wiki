@@ -7,18 +7,18 @@
 
 ## 🔧 API Reference
 - [Overview](API-Reference)
-  - Services
-    - [BaseService](BaseService)
-    - [RestService](RestService)
-    - [SOAPService](SOAPService)
-    - [SFTPService](SFTPService)
-    - [WebDavService](WebDavService)
-  - Utilities
-    - [ByteStream](ByteStream)
-    - [contentHeader](contentHeader)
-    - [headers](headers)
-    - [multipart](multipart)
-    - [urlencoded](urlencoded)
+- Services
+  - [BaseService](BaseService)
+  - [RestService](RestService)
+  - [SOAPService](SOAPService)
+  - [SFTPService](SFTPService)
+  - [WebDavService](WebDavService)
+- Utilities
+  - [ByteStream](ByteStream)
+  - [contentHeader](contentHeader)
+  - [headers](headers)
+  - [multipart](multipart)
+  - [urlencoded](urlencoded)
 
 ## 🛠️ Usage
 - [Examples](Examples)

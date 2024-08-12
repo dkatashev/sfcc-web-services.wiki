@@ -102,7 +102,7 @@ server.get('Show', function(req, res, next) {
         method: 'GET',
     });
 
-    res.render('helloWorld', { message: result });
+    res.json({ result: result.object });
     next();
 });
 
@@ -117,6 +117,6 @@ Navigate to `https://[your-site]/HelloWorld-Show` to see the output from the ser
 
 Now that you've successfully installed and verified the SFCC Web Service Library, you can explore the following sections to learn more:
 
-1. **[Architecture Overview](./Architecture-Overview)**: Understand the core components and structure of the library.
-2. **[Usage](./Usage)**: Detailed documentation on using the library with different web services (REST, SOAP, SFTP, WebDAV, Email).
-3. **[Customization](./Customization)**: Learn how to customize and extend the library to fit your needs.
+1. **[Architecture Overview](Architecture-Overview)**: Understand the core components and structure of the library.
+2. **[Usage](Examples)**: Detailed documentation on using the library with different web services (REST, SOAP, SFTP, WebDAV, Email).
+3. **[Contributing](Contributing)**: Learn how you can contribute to the project.
