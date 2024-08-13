@@ -3,7 +3,7 @@
 ## 📚 Documentation
 - [Introduction](Home)
 - [Getting Started](Getting-Started)
-- [Architecture-Overview](Architecture-Overview)
+- [Architecture Overview](Architecture-Overview)
 
 ## 🔧 API Reference
 - [Overview](API-Reference)

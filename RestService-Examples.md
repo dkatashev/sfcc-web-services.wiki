@@ -1,8 +1,6 @@
 # REST Service Examples
 
-## GET Request
-
-### Example: Fetching JSON Data from an API
+## Fetching JSON Data from an API
 
 This example demonstrates how to perform a simple GET request to retrieve JSON data from a REST API.
 
@@ -33,7 +31,7 @@ var OrderRestService = RestService.extend({
 var result = OrderRestService.fetchOrderDetails(order);
 ```
 
-### Example: Fetching Data and Saving to a File
+## Fetching Data and Saving to a File
 
 In this example, the GET request retrieves data from an API and saves the response directly to a file.
 
@@ -54,7 +52,8 @@ var FileSavingRestService = RestService.extend({
      * @returns {dw.svc.Result} - The service result.
      */
     fetchOrderAndSaveToFile: function (order) {
-        var outFile = new File(File.IMPEX + File.SEPARATOR + 'orders' + File.SEPARATOR + order.orderNo + '.json');
+        var filePath = [File.IMPEX, 'orders', order.orderNo + '.json'].join(File.SEPARATOR);
+        var outFile = new File(filePath);
 
         return this.fetch({
             method: 'GET',
@@ -67,9 +66,7 @@ var FileSavingRestService = RestService.extend({
 var result = FileSavingRestService.fetchOrderAndSaveToFile(order);
 ```
 
-## POST Request
-
-### Example: Sending JSON Data to an API
+## Sending JSON Data to an API
 
 This example demonstrates how to send a POST request with JSON data.
 
@@ -104,7 +101,7 @@ var OrderRestService = RestService.extend({
 var result = OrderRestService.sendOrderDetails(order);
 ```
 
-### Example: Sending Form URL-encoded Data
+## Sending Form URL-encoded Data
 
 This example shows how to send data as URL-encoded form data in a POST request.
 
@@ -139,7 +136,7 @@ var FormRestService = RestService.extend({
 var result = FormRestService.sendOrderAsForm(order);
 ```
 
-### Example: Sending Multipart Form Data
+## Sending Multipart Form Data
 
 This example demonstrates how to send multipart form data, which can include files and form fields.
 
@@ -162,7 +159,8 @@ var MultipartRestService = RestService.extend({
         var File = require('dw/io/File');
         var HTTPRequestPart = require('dw/net/HTTPRequestPart');
 
-        var fileData = new File(File.IMPEX + File.SEPARATOR + 'orders' + File.SEPARATOR + order.orderNo + '.xml');
+        var filePath = [File.IMPEX, 'orders', order.orderNo + '.xml'].join(File.SEPARATOR);
+        var fileData = new File(filePath);
 
         return this.fetch({
             method: 'POST',
@@ -179,7 +177,7 @@ var MultipartRestService = RestService.extend({
 var result = MultipartRestService.sendOrderWithFile(order);
 ```
 
-### Example: Sending Multipart Mixed Data
+## Sending Multipart Mixed Data
 
 This example demonstrates sending multipart/mixed data, often used when mixing different types of content in a single request.
 
